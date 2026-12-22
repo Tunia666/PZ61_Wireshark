@@ -1,1 +1,12 @@
-{"name":"pz61-wireshark","version":"1.0.0","private":true,"scripts":{"start":"node server.js","traffic":"node traffic.js"},"engines":{"node":">=20"}}
+{
+    "name": "pz61-wireshark",          
+    "version": "1.0.0",              
+    "private": true,                   
+    "scripts": {
+        "start": "node server.js",    
+        "traffic": "node traffic.js"   
+    },
+    "engines": {
+        "node": ">=20"                 
+    }
+}
