@@ -1,0 +1,28 @@
+Frame 16: Packet, 172 bytes on wire (1376 bits), 172 bytes captured (1376 bits)
+Ethernet II, Src: 02:00:00:00:00:20, Dst: 02:00:00:00:00:10
+Internet Protocol Version 4, Src: 198.51.100.20, Dst: 192.0.2.10
+Transmission Control Protocol, Src Port: 30561, Dst Port: 53102, Seq: 1, Ack: 81, Len: 118
+Hypertext Transfer Protocol
+    HTTP/1.1 404 Not Found\r\n
+        Response Version: HTTP/1.1
+        Status Code: 404
+        [Status Code Description: Not Found]
+        Response Phrase: Not Found
+    Content-Type: application/json\r\n
+    Content-Length: 21\r\n
+        [Content length: 21]
+    Connection: close\r\n
+    \r\n
+    [Request in frame: 14]
+    [Time since request: 402.000 microseconds]
+    [Request URI: /api/missing]
+    [Full request URI: http://198.51.100.20:30561/api/missing]
+    File Data: 21 bytes
+JavaScript Object Notation: application/json
+    Object
+        Member: error
+            [Path with value: /error:Not Found]
+            [Member with value: error:Not Found]
+            String value: Not Found
+            Key: error
+            [Path: /error]

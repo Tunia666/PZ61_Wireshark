@@ -1,0 +1,19 @@
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 0
+Node 0: 192.0.2.10:53101
+Node 1: 198.51.100.20:30561
+78
+GET /api/hello HTTP/1.1
+Host: 198.51.100.20:30561
+User-Agent: NetworkLab
+
+
+	116
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 26
+Connection: close
+
+{"message":"hello","id":7}
+===================================================================
