@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#16223b;font-family:Arial,sans-serif}
+header{background:#17345e;color:white;padding:22px 24px}header h1{margin:0 0 6px;font-size:24px}
+header p{margin:0;color:#dbe6f8}main{max-width:1000px;margin:22px auto;padding:0 16px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+button{border:0;border-radius:9px;background:#1b64b2;color:white;padding:11px 15px;font-size:14px;cursor:pointer}
+button:hover{background:#124e90}button.secondary{background:#4e5e76}button.danger{background:#a93b3b}
+.status{padding:13px;background:white;border-left:4px solid #1b64b2;border-radius:7px;margin-bottom:16px;min-height:45px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0 18px}
+.stat{padding:15px 18px;border-radius:10px;background:white;min-width:170px;box-shadow:0 1px 4px #dbe2ee}
+.stat b{font-size:22px;display:block;margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{padding:17px;background:white;border-radius:12px;box-shadow:0 1px 6px #dbe2ee}
+.card h3{font-size:18px;margin:0 0 10px}.card p{margin:6px 0;font-size:14px}
+footer{max-width:1000px;margin:20px auto;padding:0 16px;color:#62718a}
